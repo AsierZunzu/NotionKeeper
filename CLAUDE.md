@@ -38,7 +38,7 @@ node --test test/notionClient.test.ts
 # Run tests whose name matches a pattern
 node --test --test-name-pattern="keepLastWeek" "test/**/*.test.ts"
 
-# ESLint + tsc type-check
+# oxlint + tsc type-check
 npm run lint
 ```
 

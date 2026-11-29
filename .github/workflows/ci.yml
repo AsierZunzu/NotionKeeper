@@ -26,7 +26,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Run ESLint and type-check
+      - name: Run oxlint and type-check
         run: npm run lint
 
   test:

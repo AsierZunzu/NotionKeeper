@@ -11,16 +11,14 @@
   "scripts": {
     "start": "node src/notionKeeper.ts",
     "test": "node --test \"test/**/*.test.ts\"",
-    "lint": "eslint . && tsc"
+    "lint": "oxlint --deny-warnings && tsc"
   },
   "dependencies": {
     "cron-parser": "5.10.6"
   },
   "devDependencies": {
-    "@eslint/js": "10.0.1",
     "@types/node": "26.6.10",
-    "eslint": "10.15.0",
-    "typescript": "6.0.3",
-    "typescript-eslint": "8.74.0"
+    "oxlint": "1.95.0",
+    "typescript": "6.0.3"
   }
 }
