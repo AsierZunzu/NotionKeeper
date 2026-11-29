@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["eslint", "typescript", "oxc"],
+  "categories": {
+    "correctness": "error"
+  },
+  "ignorePatterns": ["node_modules/", "target/"],
+  "rules": {
+    "curly": "error",
+    "eqeqeq": "error",
+    "no-empty": ["error", { "allowEmptyCatch": false }],
+    "no-fallthrough": "error",
+    "default-case-last": "error",
+    "no-unneeded-ternary": "error",
+    "no-extra-boolean-cast": "error"
+  }
+}

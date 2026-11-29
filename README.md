@@ -67,12 +67,10 @@ The Notion client (`src/notionClient.ts`) is tested against a fake Notion API: t
 
 ## Code style
 
-The project is written in TypeScript and runs directly on Node.js 26 (native type stripping, no build step). [ESLint](https://eslint.org/) with [typescript-eslint](https://typescript-eslint.io/) enforces a consistent style ([`eslint.config.js`](eslint.config.js)) and `tsc` type-checks the code in strict mode:
+The project is written in TypeScript and runs directly on Node.js 26 (native type stripping, no build step). [oxlint](https://oxc.rs/docs/guide/usage/linter.html) enforces a consistent style ([`.oxlintrc.json`](.oxlintrc.json)) and `tsc` type-checks the code in strict mode:
 
 - Mandatory braces on all control structures, strict equality, no empty `catch` blocks
-- Standard naming conventions (PascalCase types, camelCase functions and variables, UPPER_CASE constants)
-- One statement per line, `default` comes last, no switch fall-through
-- Files end with a newline
+- `default` comes last, no switch fall-through
 
 Lint runs automatically on every push and pull request via the **lint** GitHub Actions job. Run it locally with:
 
