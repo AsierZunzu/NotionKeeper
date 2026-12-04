@@ -1,6 +1,39 @@
+# Secrets and local config
 .env
 **/.env
+.env.*
+**/.env.*
+credentials.json
+
+# Local backup exports
+*.zip
+
+# Dependencies and build/test output
 node_modules
+target
+coverage
+*.log
+
+# Tests and tooling (not needed at runtime)
 test
+.editorconfig
+.oxlintrc.json
+tsconfig.json
+
+# VCS, CI and editor/agent metadata
 .git
+.gitattributes
+.gitignore
 .github
+.claude
+.idea
+.vscode
+
+# Docs and Docker/compose files
+*.md
+Dockerfile
+.dockerignore
+compose*.yaml
+compose*.yml
+docker-compose*.yaml
+docker-compose*.yml
