@@ -1,4 +1,4 @@
-FROM node:26-slim
+FROM node:26.14.0-slim
 
 ENV NODE_ENV=production
 
