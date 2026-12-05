@@ -14,7 +14,7 @@
     "lint": "oxlint --deny-warnings && tsc"
   },
   "dependencies": {
-    "cron-parser": "5.10.6"
+    "cron-parser": "5.10.7"
   },
   "devDependencies": {
     "@types/node": "26.6.10",
